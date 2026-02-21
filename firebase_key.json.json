@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "kamia-felisan-grade8-librarydb",
+  "private_key_id": "5c6285733a9ecea20889dec22ecf4c351ed83469",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDabTmHe21FW/pW\nBP+MKjNnBBF5Qyec2Wz18DL8nlv1AX/1Ca8V/R0fvnTns183h97jZzoQoWqYPSQh\nh5+Y9xKiAFWF82JJdHv1OUuKDmojnlLg06czSLi0wSpx4efSz27cf2eGC48T1jJA\n71x5s94DG+5auQB06wMvQp2M+IxQGQL8lYp/z53ewwJ7O9QKaboNf9iUO0Ct33kk\ndbufNAbmTtdBtCePsC932iazto+Cso1gFNjqTcK779TuaKskyF09HzIpAqr0CVmM\n1/bgqOvPKfUwiM9zAy1oRKO0yGccdU1h7+aUWSpGEPmAq3s6TkyHna9rT+hnqXSW\n7f/7m/hvAgMBAAECggEAAqcEkFMc4BSTr9C5Y7PYJ55Ch2TxNF6QNqpXNtRwzG2w\nu+0wAvCDFobDDP8+Hu1Xn7j6A7KvbzAq4fyvdkrlydwpgwoSEvnxpBLb384jVtG4\n3ZcPDDiMBFHmLeIu5P303C5F4mL94Uv0FJrI1jIrdive00Y02GFJiseLJJJDbe43\naA74opbGND00MYsOsmN+wlbFCCg0IU8AKLnAZvxa74kv6adTjNRiQjuRtQmej0uS\n/FGZpbhODLgPtCaiHaDQwB3yD9DoA2H89kTAK0+mWSNRPMJNz0kSeZ2Iiar9Y2h8\nlVSko9InKTynPXwVrEMV42ez8mWXu4PJ8dtMdSWzRQKBgQD49PFaHPP+zEL08W5U\n6N+IK/95r81jM6vT+tRKSRR9oeELix+Klys/bcq+wnkfTTbMtziZ8LnSie6biKU+\nIpnF9axQ9tQV7rV9u/Y5Bw5srEm8jADMWvCxO1qTrInezwConpiN997c57/Kk9Nd\nUKTUPdsOrITrw4eFGKoIDrW7tQKBgQDgmys6+2owrgGaPtNDXs+TWSfKaLkLeRZi\nEvsz36nvfOWi6WHGysFiW3/Z1a9w4TcJxJqil2ACGCC4Ouz/O61DSjonWCZhdbL2\ns1OUw04nmgDbmbAzDGwzyrGBdxsvBFCQqdsiooyJSgEKNbTXusZtCFLW+BeOwSFO\nIE/E9Q0iEwKBgQCLUHanGMCpeyCU9W3qcg50ozppnClxM/8ZtqmJkG+5BhdrYEUc\nRw/ahNQJ/8XL8GeUE4vHCWDTIoC15Lejl7U5hAsTm6x/QX+qhr54lyxJP/hbXHUt\n5k3+v9ol/U2Bs5EIywdPmr/KGp3G/QYwl+pFIwAsq/oN/PMfVfgAXkrwaQKBgCa2\nmBzyeLsrQttzOLbEAMNE+rbIlhyEIneFDgdC5eeBf5M05sV87Rgm7UJ+sl6icvoc\nCQs9TC8QOZOHlJHpl1Oh16QwbW0e/FnJTv61KyNoR/2R3+zslznWFgJapTTVaY2F\nuV+e5NpFByjbWPBWIR1p8d1bpbPVVghBSX6JPlpBAoGBAPLxODMC9CfT0tldITuN\n5MxEQYUG7bFXvA1oe6A1b96n9ruwFLKXtt+n1L2pqvqbc+KG6ZpEkvAaDgcbBf9S\ndy0dGPW6PvVUibFm0DwFhzJN48M1hpCkj9EKvXaOKuIpbYGnuW2M22U/Uc0hMOxm\ndvlFD01fZ9TsBWUgIn2em0O1\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@kamia-felisan-grade8-librarydb.iam.gserviceaccount.com",
+  "client_id": "101971484798743094142",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40kamia-felisan-grade8-librarydb.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
